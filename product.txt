@@ -1,0 +1,26 @@
+1 Microsoft Office 365 69.99
+2 Adobe Photoshop 2024 89.99
+3 Apple AirPods Pro 249
+4 Samsung Galaxy Watch6 299.99
+5 Logitech MX Master 3S 99.95
+6 Spotify Premium 12.99
+7 Netflix Standard Plan 15.49
+8 Nintendo Switch OLED 349.99
+9 iPhone 15 Pro 1199
+10 Samsung Galaxy S24 Ultra 1399.99
+11 Dell XPS 13 999
+12 MacBook Air M2 1099
+13 PlayStation 5 499.99
+14 Xbox Series X 489
+15 Steam Gift Card 50 50
+16 Adobe Premiere Pro 2024 79.99
+17 Grammarly Premium 29.95
+18 Visual Studio Pro 249
+19 Bitdefender Total Security 59.99
+20 JetBrains All Products Pack 149
+21 Minecraft Java Edition 26.95
+22 Logitech C920 Webcam 74.99
+23 Google Nest Mini 49
+24 ESET NOD32 Antivirus 39.95
+25 Avast Premium Security 59.99
+26 B-STOCK Iphone X 7800
